@@ -1,8 +1,8 @@
 {
   "version": "2.1.0",
-  "build_time": "2026-12-13T12:57:34.400Z",
-  "duration_ms": 1086493,
-  "duration_formatted": "1086.49s",
+  "build_time": "2026-12-14T07:40:50.559Z",
+  "duration_ms": 528383,
+  "duration_formatted": "528.38s",
   "node_version": "v22.23.5",
   "days_grabbed": 7,
   "max_connections": 10,
