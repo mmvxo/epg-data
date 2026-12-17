@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-16T17:03:35.890Z",
+  "timestamp": "2026-12-17T00:02:18.656Z",
   "totals": {
     "channels": 850,
-    "programmes": 103986
+    "programmes": 103792
   },
   "by_provider": {
     "cubmu.com": {
@@ -15,23 +15,23 @@
     },
     "maxstream.tv": {
       "channels": 129,
-      "programmes": 3376
+      "programmes": 3253
     },
     "starhubtvplus.com": {
       "channels": 220,
-      "programmes": 45132
+      "programmes": 45471
     },
     "tivie.id": {
       "channels": 55,
-      "programmes": 3339
+      "programmes": 3408
     },
     "vidio.com": {
       "channels": 65,
-      "programmes": 9077
+      "programmes": 8342
     },
     "visionplus.id": {
       "channels": 262,
-      "programmes": 43062
+      "programmes": 43318
     }
   }
 }
