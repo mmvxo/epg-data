@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "timestamp": "2026-12-23T22:58:08.199Z",
+  "timestamp": "2026-12-24T05:42:29.302Z",
   "summary": {
     "total": 7,
     "success": 7,
@@ -10,7 +10,7 @@
   "providers": {
     "cubmu.com": {
       "status": "success",
-      "duration_ms": 8715,
+      "duration_ms": 12332,
       "channels": 76,
       "programmes": 0,
       "size_bytes": 9713,
@@ -18,7 +18,7 @@
     },
     "dens.tv": {
       "status": "success",
-      "duration_ms": 10580,
+      "duration_ms": 11138,
       "channels": 43,
       "programmes": 0,
       "size_bytes": 6394,
@@ -26,42 +26,42 @@
     },
     "maxstream.tv": {
       "status": "success",
-      "duration_ms": 92006,
+      "duration_ms": 81320,
       "channels": 129,
-      "programmes": 3020,
-      "size_bytes": 1038605,
+      "programmes": 3234,
+      "size_bytes": 1110788,
       "error": null
     },
     "starhubtvplus.com": {
       "status": "success",
-      "duration_ms": 58560,
+      "duration_ms": 57413,
       "channels": 220,
-      "programmes": 45607,
-      "size_bytes": 32785947,
+      "programmes": 45379,
+      "size_bytes": 32376972,
       "error": null
     },
     "tivie.id": {
       "status": "success",
-      "duration_ms": 581325,
+      "duration_ms": 289475,
       "channels": 55,
-      "programmes": 3904,
-      "size_bytes": 1610518,
+      "programmes": 2763,
+      "size_bytes": 1157720,
       "error": null
     },
     "vidio.com": {
       "status": "success",
-      "duration_ms": 53648,
+      "duration_ms": 49249,
       "channels": 65,
-      "programmes": 9126,
-      "size_bytes": 4304529,
+      "programmes": 9231,
+      "size_bytes": 4319491,
       "error": null
     },
     "visionplus.id": {
       "status": "success",
-      "duration_ms": 67906,
+      "duration_ms": 61467,
       "channels": 262,
-      "programmes": 41518,
-      "size_bytes": 17076532,
+      "programmes": 42526,
+      "size_bytes": 17435868,
       "error": null
     }
   }
